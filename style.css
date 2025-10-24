@@ -1,0 +1,11 @@
+.logo {
+    width: 3rem;
+}
+
+.title {
+    justify-content: space-between;
+}
+
+.button {
+    height: 2.5rem;
+}
